@@ -5,10 +5,10 @@ go 1.25
 toolchain go1.27.4
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.2
+	github.com/aws/aws-sdk-go-v2 v1.51.4
 	github.com/aws/aws-sdk-go-v2/config v1.34.3
 	github.com/aws/aws-sdk-go-v2/service/route53 v1.74.0
-	github.com/aws/smithy-go v1.32.0
+	github.com/aws/smithy-go v1.33.1
 	gopkg.in/yaml.v3 v3.0.1
 )
 
